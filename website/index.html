@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent public library of recovered documents from the DOJ Epstein release.">
+  <meta name="color-scheme" content="light">
+  <title>Unredacted files | Epstein Library</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="catalog.js" defer></script>
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="independent"><div class="container">An independent public archive. Not affiliated with the U.S. Department of Justice.</div></div>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a class="brand" href="./"><img src="assets/mark.svg" width="52" height="60" alt=""><span>Epstein Library<strong>Unredacted files</strong></span></a>
+      <a class="original-link" href="https://www.justice.gov/epstein">Original DOJ library <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <div class="nav-band"><nav class="container" aria-label="Main navigation"><a href="./" data-nav="home">Library home</a><a href="?view=files" data-nav="files">All files</a><a href="?view=about" data-nav="about">About this archive</a></nav></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Epstein Library</a><span aria-hidden="true">›</span><span id="crumb">Unredacted files</span></nav>
+    <div class="layout">
+      <aside>
+        <h2>Epstein Library</h2>
+        <nav class="side-nav" aria-label="Library navigation"><a href="./" data-side="home">Unredacted files</a><a href="?view=files" data-side="files">Search the library</a><a href="?view=about" data-side="about">About this archive</a><a href="https://www.justice.gov/epstein/doj-disclosures">DOJ disclosures <span aria-hidden="true">↗</span></a></nav>
+        <div class="sidebar-note"><span class="small-rule"></span><p>Public access to recovered records.</p><p id="sidebar-count">No files published yet.</p></div>
+      </aside>
+      <main id="main" tabindex="-1">
+        <h1 id="page-title">Unredacted files</h1>
+        <p class="lead" id="page-lead">Recovered documents from the DOJ Epstein release, organized by their original collection.</p>
+        <div id="library-view">
+          <div class="notice"><h2>About these files</h2><p>This archive contains published recovery editions. Redactions protecting victims are retained. Each file is an independent edition, not a new DOJ release.</p></div>
+          <form id="search-form" role="search" action="./">
+            <label for="search">Search published files</label>
+            <div class="search-row"><input id="search" name="q" type="search" placeholder="File number, title, or keyword" autocomplete="off"><button type="submit">Search</button></div>
+            <p class="search-hint">Searches file numbers, titles, and descriptions.</p>
+          </form>
+          <section id="collections" aria-labelledby="browse-heading">
+            <div class="section-heading"><h2 id="browse-heading">Browse by collection</h2><span id="total-count">0 files</span></div>
+            <details class="collection-group" open><summary>Epstein Files Transparency Act</summary><div class="dataset-grid" id="datasets"></div></details>
+            <div id="other-collections"></div>
+          </section>
+          <section id="results" hidden aria-labelledby="results-heading">
+            <div class="results-toolbar"><h2 id="results-heading" tabindex="-1">Published files</h2><label for="sort">Sort by <select id="sort"><option value="id">File number</option><option value="newest">Newest first</option><option value="title">Title</option></select></label></div>
+            <p id="result-count" role="status" aria-live="polite"></p>
+            <div id="file-list"></div>
+            <nav id="pagination" class="pagination" aria-label="Results pages"></nav>
+          </section>
+        </div>
+        <section id="about-view" hidden class="about-copy">
+          <h2>An independent document archive</h2>
+          <p>This site presents recovered editions of documents originally released through the Department of Justice’s Epstein Library. It follows the source library’s collection structure so records are easy to locate and compare.</p>
+          <h2>What “unredacted” means here</h2>
+          <p>An edition may restore selected passages while retaining redactions that protect victims. Consult the document and its recovery note for the scope of a particular edition. A recovered passage is not, by itself, proof of an allegation.</p>
+          <h2>Using the library</h2>
+          <p>Browse a collection or search by file number, title, or description. Open a PDF to read it in your browser, or use its download link to keep a copy. Original-source links appear when supplied for an edition.</p>
+          <p><a href="https://www.justice.gov/epstein/doj-disclosures">Visit the original DOJ disclosures</a></p>
+        </section>
+        <noscript><p>Enable JavaScript to search and browse this library. You can also open the <a href="all-files.html">complete file list</a>.</p></noscript>
+      </main>
+    </div>
+  </div>
+  <footer><div class="container footer-inner"><div><strong>Epstein Library</strong><p>Unredacted files · Independent public archive</p></div><div><a href="?view=about">About this archive</a><a href="https://www.justice.gov/epstein">Original DOJ library</a><a href="all-files.html">Complete file list</a></div></div></footer>
+</body>
+</html>
