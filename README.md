@@ -1,5 +1,7 @@
 # Public library
 
+[Open the live library](https://kvngnsn.github.io/epstein-library/) · [Upload folder on GitHub](https://github.com/kvngnsn/epstein-library/tree/main/website/files)
+
 A static, display-only library for published recovery PDFs. The layout follows [DOJ Disclosures](https://www.justice.gov/epstein/doj-disclosures): navy masthead, library navigation, collection accordions and file lists. It is labeled as an independent archive.
 
 ## Publish through GitHub
