@@ -93,13 +93,13 @@
   }
   if (view === "about") {
     $("page-title").textContent = "About this archive";
-    $("page-lead").textContent = "Public access to independently recovered records.";
+    $("page-lead").textContent = "Public access to recovered text and its comparison sources.";
     $("library-view").hidden = true;
     $("about-view").hidden = false;
   } else {
     if (collection) {
       $("page-title").textContent = `${collection.title} files`;
-      $("page-lead").textContent = `Published recovery editions from ${collection.title}.`;
+      $("page-lead").textContent = `Recovered-excerpt reports from ${collection.title}.`;
     } else if (view === "files") {
       $("page-title").textContent = "Search the library";
       $("page-lead").textContent = "Find a published document by file number, title, or keyword.";
