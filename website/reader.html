@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Document reader | Epstein Library</title><link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/reader.css"><script src="catalog.js" defer></script><script src="assets/reader.js" type="module"></script></head>
+<body>
+<header class="reader-head"><div class="reader-title"><a href="./?view=files">← Library</a><h1 id="document-title">Loading document</h1><a id="download" download>Download PDF</a><a id="original">Original DOJ file ↗</a></div>
+<div class="reader-controls"><form id="page-form"><label for="page-input">Page</label><input id="page-input" type="number" min="1" value="1" inputmode="numeric"><span id="page-total"></span><button type="submit">Go</button></form><div class="zoom"><button id="zoom-out" aria-label="Zoom out">−</button><button id="fit-width">Fit width</button><button id="zoom-in" aria-label="Zoom in">+</button></div><label class="jump-label" for="restored-select">Restored text</label><select id="restored-select"><option value="">Choose a restoration</option></select><button id="sources">Sources & notes</button></div>
+<div class="reader-legend"><span class="swatch"></span>Yellow marks verified text inserted into the original redaction boxes. Other redactions retain their released appearance.</div></header>
+<main id="pages" aria-label="Scrollable PDF pages" tabindex="0"><p id="status" role="status">Loading the full document…</p><div id="page-stack"></div></main>
+<noscript><p>Enable JavaScript for the scrolling reader, or use the PDF download links in the <a href="all-files.html">complete file list</a>.</p></noscript>
+</body></html>

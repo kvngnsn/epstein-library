@@ -1,0 +1,61 @@
+{
+  "id": "EFTA00039972",
+  "title": "MCC interview professional reference - highlighted edition",
+  "published": "2026-12-05",
+  "description": "6 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00039972.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 7,
+  "original_pages": 6,
+  "notes_page": 7,
+  "restored_pages": [
+    5
+  ],
+  "restorations": [
+    {
+      "page": 5,
+      "value": "DANIELS",
+      "rects": [
+        [
+          157.0,
+          321.0,
+          202.5,
+          333.0
+        ]
+      ],
+      "font_sizes": [
+        8.807
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

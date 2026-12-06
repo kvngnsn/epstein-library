@@ -1,0 +1,45 @@
+{
+  "id": "EFTA00215373",
+  "title": "DOJ breach-notice letter heading - highlighted edition",
+  "published": "2026-12-05",
+  "description": "2 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00215373.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 3,
+  "original_pages": 2,
+  "notes_page": 3,
+  "restored_pages": [
+    1
+  ],
+  "restorations": [
+    {
+      "page": 1,
+      "value": "R. Alexander Acosta",
+      "rects": [
+        [
+          283.0,
+          711.0,
+          420.5,
+          726.0
+        ]
+      ],
+      "font_sizes": [
+        10.495
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

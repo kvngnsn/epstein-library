@@ -42,17 +42,19 @@
   function card(file) {
     const article = element("article", undefined, "file");
     const heading = element("h3");
-    heading.append(link(file.title, file.path));
+    heading.append(link(file.title, `reader.html?id=${encodeURIComponent(file.id)}`));
     const meta = element("div", undefined, "file-meta");
     meta.append(element("span", file.id), element("span", file.collection_title), element("span", `PDF · ${file.size_label}`));
     if (file.published) meta.append(element("span", `Published ${file.published}`));
+    if (file.original_pages) meta.append(element("span", `${file.original_pages} original pages`));
     article.append(heading, meta);
     if (file.description) article.append(element("p", file.description, "file-description"));
     if (file.recovery_note) article.append(element("p", file.recovery_note, "file-note"));
     const actions = element("div", undefined, "file-actions");
     const download = link("Download PDF", file.path);
     download.download = file.filename;
-    actions.append(download);
+    actions.append(link("Read & scroll", `reader.html?id=${encodeURIComponent(file.id)}`), download);
+    if (file.restored_pages?.length) actions.append(link("Jump to restored text", `reader.html?id=${encodeURIComponent(file.id)}#page=${file.restored_pages[0]}`));
     if (file.source_url) actions.append(link("Original DOJ file", file.source_url));
     article.append(actions);
     return article;
@@ -65,7 +67,7 @@
     if (!showResults) return;
     let files = catalog.files.filter(file => !collection || file.collection === collection.id);
     const words = query.toLowerCase().trim().split(/\s+/).filter(Boolean);
-    files = files.filter(file => words.every(word => `${file.id} ${file.title} ${file.description} ${file.collection_title}`.toLowerCase().includes(word)));
+    files = files.filter(file => words.every(word => `${file.id} ${file.title} ${file.description} ${file.collection_title} ${(file.restorations || []).map(r => r.value).join(" ")}`.toLowerCase().includes(word)));
     const sort = $("sort").value;
     files.sort((a,b) => sort === "newest" ? b.published.localeCompare(a.published) || a.id.localeCompare(b.id) : sort === "title" ? a.title.localeCompare(b.title) : a.id.localeCompare(b.id, undefined, {numeric:true}));
     const pages = Math.max(1, Math.ceil(files.length / pageSize));
@@ -99,7 +101,7 @@
   } else {
     if (collection) {
       $("page-title").textContent = `${collection.title} files`;
-      $("page-lead").textContent = `Recovered-excerpt reports from ${collection.title}.`;
+      $("page-lead").textContent = `Highlighted recovery editions from ${collection.title}.`;
     } else if (view === "files") {
       $("page-title").textContent = "Search the library";
       $("page-lead").textContent = "Find a published document by file number, title, or keyword.";

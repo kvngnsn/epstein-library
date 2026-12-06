@@ -1,0 +1,247 @@
+{
+  "id": "EFTA02809392",
+  "title": "USVI brief legal citations - highlighted edition",
+  "published": "2026-12-05",
+  "description": "45 original pages, with 3 verified restorations highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02809392.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 46,
+  "original_pages": 45,
+  "notes_page": 46,
+  "restored_pages": [
+    4
+  ],
+  "restorations": [
+    {
+      "page": 4,
+      "value": "Perez",
+      "rects": [
+        [
+          72.0,
+          498.0,
+          99.0,
+          512.5
+        ]
+      ],
+      "font_sizes": [
+        10.12
+      ]
+    },
+    {
+      "page": 4,
+      "value": "White",
+      "rects": [
+        [
+          131.0,
+          565.0,
+          157.5,
+          579.5
+        ]
+      ],
+      "font_sizes": [
+        10.025
+      ]
+    },
+    {
+      "page": 4,
+      "value": "Jackson",
+      "rects": [
+        [
+          406.0,
+          565.0,
+          444.5,
+          579.5
+        ]
+      ],
+      "font_sizes": [
+        10.12
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

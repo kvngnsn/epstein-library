@@ -52,6 +52,23 @@ def build(source, output):
         published = meta.get("published", "")
         if published:
             date.fromisoformat(published)
+        numbers = {}
+        for key in ("pages", "original_pages", "notes_page"):
+            if key in meta:
+                if type(meta[key]) is not int or meta[key] < 1:
+                    raise ValueError(f"Metadata {key} must be a positive page number: {relative}")
+                numbers[key] = meta[key]
+        restored_pages = meta.get("restored_pages", [])
+        if not isinstance(restored_pages, list) or any(type(p) is not int or p < 1 for p in restored_pages):
+            raise ValueError(f"Invalid restored pages: {relative}")
+        restorations = meta.get("restorations", [])
+        if not isinstance(restorations, list) or any(not isinstance(r, dict) or type(r.get("page")) is not int or r["page"] < 1 or not isinstance(r.get("value"), str) for r in restorations):
+            raise ValueError(f"Invalid restorations: {relative}")
+        page_sizes = meta.get("page_sizes", [])
+        if not isinstance(page_sizes, list) or any(not isinstance(s, list) or len(s) != 2 or any(type(n) not in (int, float) or not 0 < n < float('inf') for n in s) for s in page_sizes):
+            raise ValueError(f"Invalid page sizes: {relative}")
+        if page_sizes and len(page_sizes) != numbers.get("pages"):
+            raise ValueError(f"Page-size count differs from page count: {relative}")
         source_url = meta.get("source_url", "")
         if source_url:
             parsed = urlparse(source_url)
@@ -67,6 +84,9 @@ def build(source, output):
             "source_url": source_url, "recovery_note": meta.get("recovery_note", ""),
             "bytes": size, "size_label": f"{size / 1048576:.1f} MB" if size >= 1048576 else f"{max(1, round(size / 1024))} KB",
             "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
+            **numbers, "restored_pages": sorted(set(restored_pages)),
+            "restorations": [{"page": r["page"], "value": r["value"]} for r in restorations],
+            "page_sizes": page_sizes,
         }
         target = output / "files" / relative
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -74,6 +94,8 @@ def build(source, output):
         files.append(record)
     for filename in ("index.html",):
         shutil.copyfile(source / filename, output / filename)
+    if (source / "reader.html").is_file():
+        shutil.copyfile(source / "reader.html", output / "reader.html")
     shutil.copytree(source / "assets", output / "assets")
     catalog = {"collections": [{"id": cid, "title": title, "count": sum(f["collection"] == cid for f in files)} for cid, title in COLLECTIONS], "files": files}
     serialized = json.dumps(catalog, ensure_ascii=True, indent=2)

@@ -1,0 +1,103 @@
+{
+  "id": "EFTA00205380",
+  "title": "Discovery request prosecutor roster - highlighted edition",
+  "published": "2026-12-05",
+  "description": "13 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00205380.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 14,
+  "original_pages": 13,
+  "notes_page": 14,
+  "restored_pages": [
+    9
+  ],
+  "restorations": [
+    {
+      "page": 9,
+      "value": "Jeffrey H. Sloman, Matt Menchel, Andy Lourie, Ann Marie Villafana, Dexter Lee, and Bruce Reinhart and state prosecutors Dahlia Weiss, Lana Belolovek, and others involved in the Epstein",
+      "rects": [
+        [
+          504,
+          609,
+          552.5,
+          623
+        ],
+        [
+          67,
+          623,
+          555.5,
+          638.5
+        ],
+        [
+          67,
+          638.5,
+          555.5,
+          654.5
+        ]
+      ],
+      "font_sizes": [
+        9.745,
+        10.87,
+        11
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

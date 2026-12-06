@@ -1,0 +1,61 @@
+{
+  "id": "EFTA02811327",
+  "title": "Bank email Market Manager reference - highlighted edition",
+  "published": "2026-12-05",
+  "description": "6 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02811327.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 7,
+  "original_pages": 6,
+  "notes_page": 7,
+  "restored_pages": [
+    4
+  ],
+  "restorations": [
+    {
+      "page": 4,
+      "value": "Casey",
+      "rects": [
+        [
+          215.0,
+          370.5,
+          238.5,
+          383.0
+        ]
+      ],
+      "font_sizes": [
+        7.586
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      792.0,
+      630.0
+    ],
+    [
+      792.0,
+      630.0
+    ],
+    [
+      792.0,
+      630.0
+    ],
+    [
+      792.0,
+      630.0
+    ],
+    [
+      792.0,
+      630.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

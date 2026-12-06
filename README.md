@@ -2,7 +2,7 @@
 
 [Open the live library](https://kvngnsn.github.io/epstein-library/) · [Upload folder on GitHub](https://github.com/kvngnsn/epstein-library/tree/main/website/files)
 
-A static, display-only library for published recovery PDFs. The first publication contains **17 recovered-excerpt reports covering 25 source-supported restorations**. Each report includes the exact replacement, redacted target context, readable source excerpt, comparison links, and evidence limitations. These are selected excerpts, not complete unredacted originals.
+A static, display-only library for **17 full-document recovery editions with 25 verified restorations highlighted in yellow**. The editions preserve all **1,212 original pages** and append 18 pages of source notes. The reader scrolls through the full document, offers zoom and page controls, and jumps directly to restored text or source notes. These remain partial recoveries: other redactions retain their released appearance.
 
 The layout follows [DOJ Disclosures](https://www.justice.gov/epstein/doj-disclosures): navy masthead, library navigation, collection accordions and file lists. It is labeled as an independent archive.
 
@@ -31,7 +31,7 @@ A PDF works without metadata. To add context, upload a JSON file alongside it wi
 }
 ```
 
-That is a format example, **not a statement that the named file has been recovered**. Dates are `YYYY-MM-DD`. Source links point to justice.gov. Only the listed metadata fields are used. Metadata is searchable; PDF full-text search is not included. IDs and titles default to the filename. “Newest first” uses the optional `published` date; undated editions follow dated ones.
+That is a format example, **not a statement that the named file has been recovered**. Dates are `YYYY-MM-DD`. Source links point to justice.gov. Only the listed metadata fields are used. Titles, descriptions, and restored text are searchable; full original-page OCR search is not included. IDs and titles default to the filename. “Newest first” uses the optional `published` date; undated editions follow dated ones.
 
 ## Local preview
 
@@ -42,7 +42,7 @@ python3 scripts/build_site.py
 python3 -m http.server 8766 --directory dist/site --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8766`. The generated `dist/site/index.html` also works directly from disk. `dist/` is ignored by Git. The site uses no external fonts, dependencies, analytics, or runtime services. `all-files.html` supplies a JavaScript-free file list.
+Open `http://127.0.0.1:8766`. Use the local HTTP server for the scrolling PDF reader. `dist/` is ignored by Git. The reader bundles PDF.js 6.5.438 locally; it uses no external CDN, fonts, analytics, or runtime services. PDF.js attribution and license are included under `website/assets/pdfjs/`. `all-files.html` supplies a JavaScript-free file list.
 
 ## Hosting
 

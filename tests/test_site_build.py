@@ -59,6 +59,23 @@ class SiteBuildTests(unittest.TestCase):
         self.assertEqual(result["files"], [])
         self.assertFalse(any(self.output.rglob("*.pdf")))
 
+    def test_reader_navigation_metadata_is_projected_without_internal_fields(self):
+        path = self.pdf()
+        path.with_suffix('.json').write_text(json.dumps({
+            'pages': 3, 'original_pages': 2, 'notes_page': 3,
+            'restored_pages': [2, 2], 'page_sizes': [[612,792],[792,612],[612,792]],
+            'restorations': [{'page':2,'value':'Example institution','font_sizes':[9],'scope_id':'INTERNAL_CANARY'}]
+        }))
+        (self.source/'reader.html').write_text('<html>Reader</html>')
+        result = site.build(self.source, self.output)
+        file = result['files'][0]
+        self.assertEqual(file['restored_pages'], [2])
+        self.assertEqual(file['notes_page'], 3)
+        self.assertEqual(file['restorations'], [{'page':2,'value':'Example institution'}])
+        self.assertEqual(file['page_sizes'][1], [792,612])
+        self.assertTrue((self.output/'reader.html').exists())
+        self.assertNotIn('INTERNAL_CANARY', (self.output/'catalog.json').read_text())
+
     def test_mislabeled_file_fails_before_publication(self):
         self.pdf().write_text("not a PDF")
         with self.assertRaisesRegex(ValueError, "Not a PDF"):

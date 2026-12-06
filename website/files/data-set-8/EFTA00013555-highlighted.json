@@ -1,0 +1,41 @@
+{
+  "id": "EFTA00013555",
+  "title": "DOJ letter official signer - highlighted edition",
+  "published": "2026-12-05",
+  "description": "1 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/DataSet%208/EFTA00013555.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 2,
+  "original_pages": 1,
+  "notes_page": 2,
+  "restored_pages": [
+    1
+  ],
+  "restorations": [
+    {
+      "page": 1,
+      "value": "John Roth",
+      "rects": [
+        [
+          293,
+          640,
+          342,
+          655
+        ]
+      ],
+      "font_sizes": [
+        10.495
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      620.25,
+      816.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

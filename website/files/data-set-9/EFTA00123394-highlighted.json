@@ -1,0 +1,41 @@
+{
+  "id": "EFTA00123394",
+  "title": "OIG evidence-disposition recipient - highlighted edition",
+  "published": "2026-12-05",
+  "description": "1 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00123394.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 2,
+  "original_pages": 1,
+  "notes_page": 2,
+  "restored_pages": [
+    1
+  ],
+  "restorations": [
+    {
+      "page": 1,
+      "value": "Salerno",
+      "rects": [
+        [
+          121.0,
+          271.5,
+          155.5,
+          284.5
+        ]
+      ],
+      "font_sizes": [
+        8.734
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "EFTA00216120",
+  "title": "Non-prosecution agreement clause - highlighted edition",
+  "published": "2026-12-05",
+  "description": "14 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00216120.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 15,
+  "original_pages": 14,
+  "notes_page": 15,
+  "restored_pages": [
+    5
+  ],
+  "restorations": [
+    {
+      "page": 5,
+      "value": "against any potential co-conspirators of Epstein, including but not limited to",
+      "rects": [
+        [
+          92,
+          498.5,
+          440,
+          512.5
+        ]
+      ],
+      "font_sizes": [
+        9.7
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      609.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}

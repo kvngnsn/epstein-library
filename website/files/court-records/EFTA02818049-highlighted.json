@@ -1,0 +1,49 @@
+{
+  "id": "EFTA02818049",
+  "title": "Bank email organization label - highlighted edition",
+  "published": "2026-12-05",
+  "description": "3 original pages, with 1 verified restoration highlighted in place. Source notes follow the original document.",
+  "source_url": "https://www.justice.gov/epstein/files/Court%20Records/Government%20of%20the%20United%20States%20Virgin%20Islands%20v.%20JPMorgan%20Chase%20Bank%2C%20N.A.%2C%20No.%20122-cv-10904%20%28S.D.N.Y.%202022%29/EFTA02818049.pdf",
+  "recovery_note": "Yellow marks inserted source-supported text. Other redactions retain their released appearance. This is a partial recovery edition, not a claim that every redaction is resolved.",
+  "pages": 4,
+  "original_pages": 3,
+  "notes_page": 4,
+  "restored_pages": [
+    3
+  ],
+  "restorations": [
+    {
+      "page": 3,
+      "value": "Morgan",
+      "rects": [
+        [
+          291.5,
+          356.5,
+          320.5,
+          370.0
+        ]
+      ],
+      "font_sizes": [
+        7.5
+      ]
+    }
+  ],
+  "page_sizes": [
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      810.0
+    ],
+    [
+      612.0,
+      792.0
+    ]
+  ]
+}
